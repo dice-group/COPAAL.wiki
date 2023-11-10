@@ -105,3 +105,7 @@ Spring.datasource.url: When use database as a cache this should define , for in 
  
 The other configurations are not need in usual runs of copaal 
 
+***
+
+when you use docker compose file you can see these parameters in the environment see here https://github.com/dice-group/COPAAL/blob/develop/service/docker-compose.yml
+
